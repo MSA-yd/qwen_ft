@@ -1,0 +1,30 @@
+# Model files (large, should be downloaded separately)
+model/
+qwen2.5_1.5b_full_results/
+qwen2.5_1.5b_lora_results/
+
+# Data (symlink + large dataset)
+data/
+
+# WandB logs (large, can be regenerated)
+wandb/
+
+# Training logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Local env (may contain secrets)
+LLaMA-Factory/.env.local

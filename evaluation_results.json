@@ -1,0 +1,508 @@
+{
+  "accuracy": 0.9492,
+  "correct": 23730,
+  "total": 25000,
+  "errors": 0,
+  "results": [
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 1,
+      "correct": false
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 1,
+      "correct": false
+    },
+    {
+      "true_label": 0,
+      "pred_label": 1,
+      "correct": false
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 1,
+      "correct": false
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 1,
+      "correct": false
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 1,
+      "correct": false
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 1,
+      "correct": false
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 1,
+      "correct": false
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 1,
+      "correct": false
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 1,
+      "correct": false
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 1,
+      "correct": false
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    },
+    {
+      "true_label": 0,
+      "pred_label": 0,
+      "correct": true
+    }
+  ]
+}
